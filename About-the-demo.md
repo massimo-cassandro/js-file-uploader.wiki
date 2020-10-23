@@ -1,8 +1,8 @@
 # About the demo
 
-The examples in the demo folder use FileUploader directly from the ES6 modules in the  <code>src</code> folder, but you can easily use one of the other versions present in the “dist” folder.
+The examples in the [demo](https://massimo-cassandro.github.io/js-file-uploader/demo/) folder load FileUploader directly from the ES6 modules in the  <code>src</code> folder, but you can easily use one of the UMD version present in the “dist” folder (see the **UMD version demo**) or the compiled all-in-one ES6 module version.
 
-They also do not use a server-side engine and therefore the server response is simulated thru a static json file (<code>demo/demo-assets/code server-side-demo-response.json</code>). However, there is a simple php example of server-side application (in <code>demo/xxxx</code>) that you can look at.
+They also do not use a server-side engine (so the form tag is not present, except in some cases) and therefore the server response is simulated thru a static json file (<code>demo/demo-assets/server-side-demo-response.json</code>). However, there is a simple php example of server-side application (in <code>/demo/php_sample</code> folder) that you can look at.
 
 The demo uses some extra tools that are not needed in your projects: [Prism](https://prismjs.com/) and [js-beautify)](https://beautifier.io/).
 For better clarity, they area managed with dedicated files, all contained in <code>demo/demo-assets</code> folder.
