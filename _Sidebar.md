@@ -1,7 +1,7 @@
 * [Home](Home)
 * [About the demo](About-the-demo)
-* [Installation](installation)
-* [Loading FileUploader](loading-fileuploader)
+* [Installation and setup](installation)
+* [FileUploader Options](options)
 
 **Recipes**
 
