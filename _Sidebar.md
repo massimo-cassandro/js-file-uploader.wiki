@@ -3,8 +3,4 @@
 * [Installation and startup](installation)
 * [Setup](setup)
 * [Server-Side scripting](server-side)
-* [FileUploader Options](options)
-
-**Recipes**
-
-* [Required Uploaders](recipes-required)
+* [Recipes](recipes)

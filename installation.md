@@ -26,7 +26,7 @@ You can also use the UMD version directly in your browser:
 ```html
 <script src="path/to/FileUploader.umd.min.js"></script>
 
-// optional language
+<!-- optional language -->
 <script src="path/to/en.umd.min.js"></script>
 ```
 

@@ -1,3 +1,0 @@
-# File Uploader options
-
-*todo*

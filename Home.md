@@ -30,3 +30,15 @@ JS-File-Uploader is tested with many browsers and mobile devices (thanks to [Bro
 ## TODO
 
 There is a long list of future implementation and fix I've planned, take a look at <https://github.com/massimo-cassandro/js-file-uploader/issues/4>.
+
+
+## References (and inspirations)
+- <https://css-tricks.com/drag-and-drop-file-uploading/>
+- <https://tympanus.net/codrops/2015/09/15/styling-customizing-file-inputs-smart-way/>
+- <https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5/Constraint_validation#Limiting_the_size_of_a_file_before_its_upload>
+- <https://www.smashingmagazine.com/2018/01/drag-drop-file-uploader-vanilla-js/>
+- <https://codepen.io/therealDaze/pen/ZaoErp>
+- <https://github.com/gridstack/gridstack.js>
+- <https://developer.mozilla.org/it/docs/Web/API/HTML_Drag_and_Drop_API>
+- <https://www.html5rocks.com/en/tutorials/dnd/basics/>
+- <https://kryogenix.org/code/browser/custom-drag-image.html>
