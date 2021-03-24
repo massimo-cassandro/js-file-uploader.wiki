@@ -55,7 +55,7 @@ To start FileUploader you must first add it to your pages as explained before, a
 
 ```js
 FileUploader({
-    selector    : [string] // selector of fileuploader elements (default `.fupl2`)
+    selector    : [string] // selector of fileuploader elements (default `.file-uploader2`)
     options     : [object] // custom options
     css         : [string] // css url
     local_strs  : [object] // localized strings
@@ -64,7 +64,7 @@ FileUploader({
 
 where:
 
-* `selector` is a string to use as a selector for FileUploader elements. It can be a `class`, an `id` or any other valid selector. FileUploader will be automatically activated on these items. The default is `.fupl2`
+* `selector` is a string to use as a selector for FileUploader elements. It can be a `class`, an `id` or any other valid selector. FileUploader will be automatically activated on these items. The default is `.file-uploader2`
 * `options` is an object of various parameters to modify the behaviors of FileUploader. This object contains the only required configuration option: `uploader_url`, the server-side scripting URL needed to save remote files. Read the [FileUploader Options] (options) chapter for details on all parameters.
 * `css` if the optional url for the css file used by FileUploader. Since it can be joined with your project css file, this parameter can be `null`.
 * `local_strs` is an object that contains localized strings for FileUploader interface. Read the **Languages** paragraph in this page for more info.
@@ -72,7 +72,7 @@ where:
 Therefore, a really minimal FileUploader setup could be:
 
 ```html
-<div class="fupl2"></div>
+<div class="file-uploader2"></div>
 
 <script type="module">
   import FileUploader from '@massimo-cassandro/js-fileuploader/dist/FileUploader.esm.min.js';
